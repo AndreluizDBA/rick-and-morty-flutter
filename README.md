@@ -1,17 +1,43 @@
-# api_publica
+# 🧪 Rick and Morty API — Flutter
 
-A new Flutter project.
+Aplicação Flutter desenvolvida com o objetivo de estudar e praticar o consumo de **APIs REST**, requisições HTTP, tratamento de respostas JSON e atualização dinâmica da interface.
 
-## Getting Started
+O projeto utiliza a API pública do **Rick and Morty** para buscar personagens e exibir suas informações na tela.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Preview
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+> Aplicação em desenvolvimento.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+A aplicação permite pesquisar personagens do universo de Rick and Morty e visualizar informações retornadas pela API.
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+- [Flutter](https://flutter.dev/)
+- [Dart](https://dart.dev/)
+- HTTP
+- REST API
+- JSON
+- StatefulWidget
+- `setState`
+- `TextEditingController`
+
+---
+
+## 🌐 API utilizada
+
+Este projeto utiliza a:
+
+**Rick and Morty API**
+
+Documentação:
+
+https://rickandmortyapi.com/documentation
+
+Endpoint utilizado:
+
+```text
+https://rickandmortyapi.com/api/character
